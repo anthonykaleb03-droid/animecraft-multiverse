@@ -1,5 +1,5 @@
 // Service worker do ANIMECRAFT — guarda o jogo no aparelho pra abrir rápido e offline.
-const CACHE = 'animecraft-v1';
+const CACHE = 'animecraft-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {

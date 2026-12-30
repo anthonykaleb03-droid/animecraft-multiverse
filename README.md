@@ -64,3 +64,10 @@ Depois abra `http://localhost:8000` no navegador.
 - As conversas com os moradores são geradas dentro do próprio jogo (sem internet e sem IA externa): variadas e no personagem, mas não são uma IA que entende qualquer assunto
 - Esta versão standalone é **solo**: o multiplayer online da versão do Muse não está incluído aqui
 - A trilha e os sons são gerados pelo próprio jogo (WebAudio), então o arquivo continua leve; o som liga no primeiro toque na tela
+
+## Novidades da versão 1.1
+
+- Tela cheia de verdade no celular (paisagem e retrato girado, sem encolher).
+- Visual estilo blocos melhorado: texturas pixeladas próprias, sombras suaves, água com brilho do sol, céu em gradiente, sol/lua quadrados e nuvens quadradas.
+- Vida no mundo: pétalas na brisa, pássaros em bandos, borboletas, vaga-lumes, flores, grama balançando, lanternas acesas à noite, fumaça nas chaminés, poço e plantação na vila.
+- Quebra progressiva com rachaduras, item dropado que voa pra você, bloco mirado destacado, mão com katana balançando e HUD com corações.
