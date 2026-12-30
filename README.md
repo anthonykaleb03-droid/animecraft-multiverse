@@ -71,3 +71,11 @@ Depois abra `http://localhost:8000` no navegador.
 - Visual estilo blocos melhorado: texturas pixeladas próprias, sombras suaves, água com brilho do sol, céu em gradiente, sol/lua quadrados e nuvens quadradas.
 - Vida no mundo: pétalas na brisa, pássaros em bandos, borboletas, vaga-lumes, flores, grama balançando, lanternas acesas à noite, fumaça nas chaminés, poço e plantação na vila.
 - Quebra progressiva com rachaduras, item dropado que voa pra você, bloco mirado destacado, mão com katana balançando e HUD com corações.
+
+## Novidades da versão 1.2
+
+- **Menos claro:** exposição, sol, céu e névoa equilibrados (cores ricas, sombras visíveis, dia sem estourar). Dá pra ajustar em Configurações → ☀️ Brilho.
+- **Controles corrigidos:** setinha ◀ anda pra esquerda e ▶ pra direita; arrastar pra esquerda olha pra esquerda (antes o movimento lateral estava invertido).
+- **Câmera:** você entra direto em **primeira pessoa**, sem escolher nada. O botão 📷 no topo alterna pra terceira pessoa (vê seu personagem andando, pulando e batendo) e volta. No computador: **C** ou **F5**.
+- **Botões limpos:** setinhas ◀▲▼▶ pra andar (segurar; duas juntas = diagonal; dois toques no ▲ = correr), ⬆️ pular (dois toques voa no Criativo), ⬇️ abaixar, e os poderes 🌀💥🔥 em botõezinhos logo acima do pular. Toque rápido na tela ataca, segurar o dedo parado quebra o bloco da mira, dois toques rápidos colocam bloco. Câmera, conversa, som, mochila, personagem e pausa viraram ícones pequenos no topo.
+- **Atualização:** o app Android 1.2 instala **por cima** da versão anterior (mesmo pacote), sem precisar apagar nada e mantendo o progresso.
