@@ -4,6 +4,14 @@ Jogo 3D de mundo aberto em blocos, inspirado em Minecraft e nos universos de ani
 Versão **standalone**: roda direto no navegador, sem depender de nenhum aplicativo.
 É só abrir o link e jogar — no celular, no tablet ou no computador.
 
+## ✨ Novidades da versão 1.3
+- 👆 **Multi-toque de verdade**: andar + pular + poder + olhar ao mesmo tempo
+- 🧱 **Construir como no Minecraft**: toque rápido coloca bloco com bloco fantasma de prévia, segurar quebra, botão 🧱 repete a colocação
+- 🎨 Gráfico mais bonito: texturas mais ricas, folhas com transparência, iluminação por face, menu com frase amarela divertida
+- 🏡 Moradores mais vivos e inteligentes: rotina, conversas entre si com balõezinhos, fogem de monstro, missões, diálogos que lembram de você; animais pastam e seguem comida
+- 💨🛡️💚 Novos poderes: dash, escudo e cura, com recarga visível
+- 📦 Atualização por cima do app já instalado, sem perder o progresso
+
 ## ▶️ Como jogar
 
 Abra o link do jogo (GitHub Pages) e toque em **Jogar · Sobrevivência** ou **Jogar · Criativo**.
@@ -19,9 +27,9 @@ Abra o link do jogo (GitHub Pages) e toque em **Jogar · Sobrevivência** ou **J
 
 ### Controles
 
-**Celular:** joystick esquerdo anda, arrastar o dedo olha em volta, botões da direita pulam, atacam, quebram/colocam blocos e usam poderes. O jogo é deitado — se o celular estiver em pé, ele gira sozinho.
+**Celular:** setinhas ◀▲▼▶ andam, arrastar o dedo olha em volta, ⬆️ pula, ⬇️ abaixa. **Multi-toque de verdade:** dá pra andar + pular + usar poder ao mesmo tempo. **Toque rápido na tela coloca o bloco** selecionado (bloco fantasma mostra onde vai), segurar parado quebra, botão 🧱 coloca e segurar repete. Poderes 🌀💥🔥💨 dash 🛡️ escudo 💚 cura, com recarga visível. 📷 alterna primeira/terceira pessoa (sempre entra em primeira). O jogo é deitado — se o celular estiver em pé, ele gira sozinho.
 
-**Computador:** WASD anda, arrastar o mouse olha, Espaço pula, Shift corre, clique esquerdo quebra, clique direito coloca bloco, Q poder, E especial, F conversar, 1–6 escolhe o bloco.
+**Computador:** WASD anda, arrastar o mouse olha, Espaço pula, Shift corre, Ctrl abaixa, clique esquerdo segurado quebra, clique direito coloca bloco (segurar repete), Q poder, E especial, R transformação, V dash, X escudo, H cura, F conversar, C/F5 câmera, 1–6 escolhe o bloco.
 
 ## 📲 Instalar como app
 
