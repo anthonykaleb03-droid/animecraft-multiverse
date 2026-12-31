@@ -143,7 +143,7 @@ select{font-size:16px;padding:8px;border-radius:9px}
       <button class="ghost" id="installBtn">📲 Instalar como app</button>
     </div>
     <p id="heroLine"></p>
-    <div id="versionBadge">ANIMECRAFT 1.3</div>
+    <div id="versionBadge">ANIMECRAFT 1.3.1</div>
   </div>
 
   <div class="panel sheet" id="charsSheet">
@@ -258,6 +258,7 @@ const SAVE_KEY='animecraft-standalone-v1';
 let save={edits:{},inv:{},coins:30,xp:0,level:1,mode:'surv',hero:0,custom:null,
   px:8,pz:14,yaw:0,dayT:0.08,sound:true,vol:0.8,quality:'auto',bright:0.88};
 try{const s=JSON.parse(localStorage.getItem(SAVE_KEY));if(s&&typeof s==='object')save=Object.assign(save,s);}catch(e){}
+if(!(save.bright>=0.6&&save.bright<=1.15))save.bright=0.88;
 let saveTimer=0;
 function persist(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(save));}catch(e){}}
 
@@ -691,6 +692,7 @@ function updateHeldItem(){
    heldMesh3.position.set(0,-0.62,0.12);heldMesh3.rotation.x=1.2;
    playerMesh.userData.armR.add(heldMesh3);}
 }
+let swingT=0;
 function swingHand(){swingT=1;}
 let playerMesh=null;
 function buildPlayerMesh(){
@@ -1703,9 +1705,12 @@ function update(dt,now){
     scene.traverse(o=>{if(o.material)o.material.needsUpdate=true;});
     layout();toast('⚙️ Modo leve ativado pra não travar');}}}
 }
+let loopErrShown=false;
 function loop(now){requestAnimationFrame(loop);
  const dt=clamp((now-last)/1000,0,0.05);last=now;
- update(dt,now);renderer.render(scene,camera);}
+ try{update(dt,now);}catch(e){if(!loopErrShown){loopErrShown=true;
+  console.error('ANIMECRAFT update',e);try{toast('⚠️ Algo falhou, mas o jogo continua — me avisa se travar');}catch(_){}}}
+ try{renderer.render(scene,camera);}catch(e){if(!loopErrShown){loopErrShown=true;console.error('ANIMECRAFT render',e);}}}
 
 /* ---------- início ---------- */
 buildPlayerMesh();renderChars();initCustomInputs();renderHotbar();syncSoundUI();

@@ -4,6 +4,10 @@ Jogo 3D de mundo aberto em blocos, inspirado em Minecraft e nos universos de ani
 Versão **standalone**: roda direto no navegador, sem depender de nenhum aplicativo.
 É só abrir o link e jogar — no celular, no tablet ou no computador.
 
+## 🛠️ Correção 1.3.1
+- 🖤 **Tela preta corrigida**: um erro fazia o mundo não desenhar (só apareciam os controles). Corrigido e testado com o jogo rodando.
+- 🛡️ Proteção nova: se algo falhar, o jogo continua desenhando e avisa, em vez de ficar preto.
+
 ## ✨ Novidades da versão 1.3
 - 👆 **Multi-toque de verdade**: andar + pular + poder + olhar ao mesmo tempo
 - 🧱 **Construir como no Minecraft**: toque rápido coloca bloco com bloco fantasma de prévia, segurar quebra, botão 🧱 repete a colocação
